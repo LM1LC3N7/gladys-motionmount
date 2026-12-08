@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Docs: trademark notice for Vogel's (no logo: the manufacturer site cannot be read)
+
 ## [0.1.2] - 2026-12-03
 
 ### Security

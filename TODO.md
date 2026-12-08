@@ -101,3 +101,4 @@ Handoff document: what is done, what was decided, what comes next.
   the stop may connect sooner.
 - **Bounds**: lines 512 bytes, 2000 lines per 10 s, 64 requests waiting,
   /data file 16 KB.
+- 2026-12-08 — Logo: none; vogels.com answers 403 on every page (bot protection, not bypassed), motionmount.com is a parked page, vogels.nl and vogelsgroup.com are unreachable; no logo, rule or holder could be read, notice says 'their respective owner'.

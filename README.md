@@ -75,3 +75,5 @@ npm run cover            # regenerates cover.png (800×534)
 
 Apache-2.0 (see `LICENSE`). The protocol knowledge comes from
 python-MotionMount (MIT, Vogel's Products): see `THIRD_PARTY_NOTICES.md`.
+
+Vogel's and its logo are trademarks of their respective owner.

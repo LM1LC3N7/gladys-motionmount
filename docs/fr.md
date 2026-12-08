@@ -194,3 +194,5 @@ Cas où l'arrêt échoue :
   mettez le support à jour avec l'application Vogel's.
 - **Préréglage non atteint** (pastille orange) : un obstacle, une main sur le
   téléviseur ou un arrêt ont interrompu la course.
+
+Vogel's et son logo sont des marques de leur titulaire.

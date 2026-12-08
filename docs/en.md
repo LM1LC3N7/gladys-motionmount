@@ -181,3 +181,5 @@ The cases where the stop fails:
   mount with the Vogel's app.
 - **Preset not reached** (orange dot): an obstruction, a hand on the TV or a
   stop interrupted the travel.
+
+Vogel's and its logo are trademarks of their respective owner.
