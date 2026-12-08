@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Docs: trademark notice for Vogel's (no logo: the manufacturer site cannot be read)
@@ -41,6 +43,7 @@ the notes of the version's GitHub Release.
 - Optional PIN of the User level, sent only when the mount asks for it; a
   refused PIN is never tried again by itself.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-motionmount/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-motionmount/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-motionmount/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-motionmount/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-motionmount/releases/tag/v0.1.1
